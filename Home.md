@@ -1,6 +1,8 @@
 # Welcome to Hederis!
 Hederis is a data-driven platform where publishers can create beautiful books at competitive speeds. We’re like Squarespace + AI for books.
 
+**NOTE: We are currently in an invite-only alpha testing phase. If you'd like to participate, please contact info@hederis.com.**
+
 ## Alpha Testing
 We're starting Alpha Testing in June 2018. This will focus on testing two early parts of our app (1) the dashboard/project navigation workspaces, and (2) the AI-driven document styling and review workspaces.
 
