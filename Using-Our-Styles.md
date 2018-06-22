@@ -160,13 +160,19 @@ _Typically contains_: Letter address, Letter salutation, Letter date, Letter sig
 
 Any nested section within a main book section. Nonfiction books are often divided into many levels sub-sections, and this wrapper can be used in that fashion. For example:
 
-![3 subsections, nested one within the other](assets-docs/nested-subsections.png)
+![3 subsections, nested one within the other](https://s3.amazonaws.com/hederisapp-storage/assets-docs/nested-subsections.png)
 
-_Typically contains_: Any block type *EXCEPT* Chapter title
+_Typically contains_: Any block or wrapper type *EXCEPT* Chapter title. CAN NOT contain Section breaks.
 
 #### Sidebar
 
+Information that is supplemental to the topic being discussed, but not part of the main narrative.
+
+_Typically contains_: Generic subheading, Plain text paragraph, most block types
+
 #### Poetry
+
+Any poem that is not an extract. For example, in a book of poetry, each poem would be nested inside a Poetry wrapper.
 
 _Typically contains_: Verse paragraph
 
