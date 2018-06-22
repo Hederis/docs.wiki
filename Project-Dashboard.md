@@ -10,6 +10,6 @@ In our Alpha Testing phase, only upload public domain works or works for which y
 We're focusing our Alpha Testing phase around public domain documents from [Project Gutenberg](https://www.gutenberg.org). If you haven't been emailed links to appropriate testing files, please contact info@hederis.com and we'll be happy to send you some.
 
 # Importing manuscript documents
-Currently, Hederis only supports manuscript uploads in Microsoft Word format.
+Currently, Hederis only supports manuscript uploads in Microsoft Word .docx format.
 
 To upload a new manuscript, first go to the [project dashboard](Project-Dashboard) for that project. Then, on the **Manuscript** tab, next to **Upload New Manuscript File**, click the **Choose File** button. A file picker window will open; use it to select the Microsoft Word document that you want to upload, then click **Open**. You'll see the file name next to the **Choose File** button on the Project Dashboard. Then click **Submit**.
