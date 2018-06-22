@@ -14,16 +14,16 @@ A section break is used to mark the start of a new book section. _Book sections_
 
 Here is the full list of available section breaks and when to use them:
 
-* **Chapter**:
-* **Halftitle Page**:
-* **Titlepage**:
-* **Copyright Page**:
-* **Dedication**:
-* **Epigraph**:
-* **Foreword**:
-* **Preface**:
-* **TOC**:
-* **Introduction**:
+* **Chapter**: By far the most common type of section, chapters contain the main content of your book.
+* **Halftitle Page**: The halftitle page is typically a pared-down version of the titlepage that occurs at the very beginning of the book, and occasionally is also repeated just before the first chapter of the book. 
+* **Titlepage**: The titlepage contains the primary information about your book: for example, the title, author name, names of any contributors, publisher, and very basic information about the publisher (like where they are located).
+* **Copyright Page**: The copyright page contains detailed information about the book, as well as legal notices like who the copyright holder is. Some examples of information that typically appears on the copyright page are: publisher's full address, contact information, book ISBN(s), a record of the printing history.
+* **Dedication**: A standalone dedication that applies to the whole book.
+* **Epigraph**: An introductory quote or passage from another work, meant to introduce the book as a whole (as opposed to an individual chapter).
+* **Foreword**: Introductory comments about the book, often (but not always) by someone other than the book's main author.
+* **Preface**: Any generic introductory section for the book that is not part of the actual story/main content.
+* **TOC**: The book's table of contents.
+* **Introduction**: 
 * **Part**:
 * **Interlude**:
 * **Appendix**:
