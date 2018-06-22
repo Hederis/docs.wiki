@@ -41,6 +41,24 @@ Here is the full list of available section breaks and when to use them:
 
 ### Style guide: Wrappers
 
+* **Extract**: 
+* **Figure**: 
+* **Bulleted List**: 
+* **Numbered List**: 
+* **Simple List**: 
+* **Definition List**: 
+* **Epigraph**: 
+* **Letter**: 
+* **Sub-section**: 
+* **Sidebar**: 
+* **Poetry**: 
+* **Note**: 
+* **Footnote**: 
+* **Endnote**: 
+* **Code Block**: 
+* **Example**: 
+* **Table**: 
+
 ## Blocks/paragraphs
 
 ### Style guide: Blocks/paragraphs
