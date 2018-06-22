@@ -146,13 +146,19 @@ _Typically contains_: Definition term, Definition definition, Definition definit
 
 #### Epigraph
 
+An introductory quotation, typically appearing at the beginning of a section.
+
 _Typically contains_: Quote paragraph, Verse paragraph, Attribution, Attribution (cont'd)
 
 #### Letter
 
+A letter.
+
 _Typically contains_: Letter address, Letter salutation, Letter date, Letter signature, Letter heading, Letter body, Letter closing, Letter postscript
 
 #### Sub-section
+
+Any nested section within a main book section. Nonfiction books are often divided into many levels sub-sections, and this wrapper can be used in that fashion. For example:
 
 _Typically contains_: Any block type *EXCEPT* Chapter title
 
