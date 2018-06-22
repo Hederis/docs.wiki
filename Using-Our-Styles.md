@@ -14,7 +14,10 @@ A section break is used to mark the start of a new book section. _Book sections_
 
 Here is the full list of available section breaks and when to use them:
 
-* **Chapter**: By far the most common type of section, chapters contain the main content of your book.
+#### Chapter
+
+By far the most common type of section, chapters contain the main content of your book.
+
 * **Halftitle Page**: The halftitle page is typically a pared-down version of the titlepage that occurs at the very beginning of the book, and occasionally is also repeated just before the first chapter of the book. 
 * **Titlepage**: The titlepage contains the primary information about your book: for example, the title, author name, names of any contributors, publisher, and very basic information about the publisher (like where they are located).
 * **Copyright Page**: The copyright page contains detailed information about the book, as well as legal notices like who the copyright holder is. Some examples of information that typically appears on the copyright page are: publisher's full address, contact information, book ISBN(s), a record of the printing history.
