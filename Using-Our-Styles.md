@@ -216,49 +216,100 @@ _Typically contains_: Caption, table
 
 ## Blocks/paragraphs
 
+A _block_ is a standalone chunk of text, like a paragraph. These are the main pieces of text in your book. Most novels don't contain much more than Chapter titles and Plain text paragraphs, but sometimes a book contains extra types of content, like poems, sub sections, letters, and so on, and those paragraphs should be tagged accordingly.
+
 ### Style guide: Blocks/paragraphs
 
-Chapter title",
-    "hblktitle": "Section title",
-    "hblknumber": "Chapter/Section number",
-    "hblksubtitle": "Chaper/Section subtitle",
-    "hblkp": "Plain text paragraph",
-    "hblkp-cont": "Plain text paragraph (cont'd)",
-    "hblkv": "Verse paragraph",
-    "hblkau": "Author name",
-    "hblkdateline": "Dateline",
-    "hblksalutation": "Salutation",
-    "hblklocation": "Location",
-    "hblksig": "Signature",
-    "hblkcode": "Code paragraph",
-    "hblkendnote": "Endnote paragraph",
-    "hblkfootnote": "Footnote paragraph",
-    "hblkli": "List item",
-    "hblkli-cont": "List item (cont'd)",
-    "hblkimg": "Image holder",
-    "hblkcaption": "Caption",
-    "hblkdialogue": "Dialogue paragraph",
-    "hblkspeaker": "Speaker name",
-    "hblkquote": "Quote paragraph",
-    "hblkline-space": "Line space",
-    "hblkorn-space": "Ornamental space",
-    "hblktitlepage-contributor": "Titlepage contributor",
-    "hblktitlepage-imprint": "Titlepage imprint",
-    "hblktitlepage-publisher": "Titlepage publisher name",
-    "hblktitlepage-dateline": "Titlepage dateline",
-    "hblkattribution": "Attribution",
-    "hblkattribution-cont": "Attribution (cont'd)",
-    "hblkletter-address": "Letter address",
-    "hblkletter-salutation": "Letter salutation",
-    "hblkletter-date": "Letter date",
-    "hblkletter-signature": "Letter signature",
-    "hblkletter-heading": "Letter heading",
-    "hblkletter-body": "Letter body",
-    "hblkletter-closing": "Letter closing",
-    "hblkletter-postscript": "Letter postscript",
-    "hblksubhead": "Generic subheading",
-    "hblkdefterm": "Definition term",
-    "hblkdefinition": "Definition definition",
-    "hblkdefinition-cont": "Definition definition (cont'd)",
-    "hblktype": "Box type",
-    "hblkdelete": "Mark for Deletion",
+#### Plain text paragraph
+
+#### Plain text paragraph (cont'd)
+
+#### Chapter title
+
+#### Section title
+
+#### Chapter/Section number
+
+#### Chaper/Section subtitle
+
+#### Verse paragraph
+
+#### Author name
+
+#### Dateline
+
+#### Salutation
+
+#### Location
+
+#### Signature
+
+#### Code paragraph
+
+#### Endnote paragraph
+
+#### Footnote paragraph
+
+#### List item
+
+#### List item (cont'd)
+
+#### Image holder
+
+#### Caption
+
+#### Dialogue paragraph
+
+#### Speaker name
+
+#### Quote paragraph
+
+#### Line space
+
+#### Ornamental space
+
+#### Titlepage contributor
+
+#### Titlepage imprint
+
+#### Titlepage publisher name
+
+#### Titlepage dateline
+
+#### Attribution
+
+#### Attribution (cont'd)
+
+#### Letter address
+
+#### Letter salutation
+
+#### Letter date
+
+#### Letter signature
+
+#### Letter heading
+
+#### Letter body
+
+#### Letter closing
+
+#### Letter postscript
+
+#### Generic subheading
+
+#### Definition term
+
+A term to be defined. This should _always_ occur inside a Definition list wrapper (but a single Definition list wrapper may contain many Definition terms and definitions).
+
+#### Definition definition
+
+The definition of a term. This should _always_ follow a Definition term paragraph and should _always_ occur inside a Definition list wrapper (but a single Definition list wrapper may contain many Definition terms and definitions).
+
+#### Definition definition (cont'd)
+
+If a definition consists of more than one paragraph, use this style for all paragraphs _after_ the first paragraph. This should _always_ occur inside a Definition list wrapper (but a single Definition list wrapper may contain many Definition terms and definitions).
+
+#### Box type
+
+#### Mark for Deletion
