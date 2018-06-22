@@ -36,7 +36,7 @@ A standalone dedication that applies to the whole book.
 
 #### Epigraph
 
-An introductory quote or passage from another work, meant to introduce the book as a whole (as opposed to an individual chapter).
+An introductory quote or passage from another work, meant to introduce the book as a whole (as opposed to an individual chapter). An epigraph section should also typically contain an epigraph wrapper (see below).
 
 #### Foreword
 
@@ -142,11 +142,11 @@ _Typically contains_: Definition term, Definition definition, Definition definit
 
 #### Epigraph
 
-_Typically contains_: Plain text paragraph, Verse paragraph
+_Typically contains_: Quote paragraph, Verse paragraph, Attribution, Attribution (cont'd)
 
 #### Letter
 
-_Typically contains_: Letter address, Letter salutation, Letter date, Letter signature, Letter heading, Letter body, Letter closing, Letter postscript",
+_Typically contains_: Letter address, Letter salutation, Letter date, Letter signature, Letter heading, Letter body, Letter closing, Letter postscript
 
 #### Sub-section
 
