@@ -224,15 +224,21 @@ A _block_ is a standalone chunk of text, like a paragraph. These are the main pi
 
 #### Plain text paragraph (cont'd)
 
-#### Chapter title
+Occasionally, a paragraph is split by another block, like a figure, code block, or example. In those cases, the continuation of the paragraph that follows the dividing block should be tagged with this style.
 
-#### Section title
+#### Chapter/Section title
+
+The main title of a book section (i.e., one of the sections listed in the Section breaks part of this documentation, above).
 
 #### Chapter/Section number
 
-#### Chaper/Section subtitle
+#### Chapter/Section subtitle
+
+#### Sub-Section title
 
 #### Verse paragraph
+
+A single line of verse, often within a larger poem. Should always be nested inside of a Poetry wrapper (however a single Poetry wrapper can contain many Verse paragraphs).
 
 #### Author name
 
