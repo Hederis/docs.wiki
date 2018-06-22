@@ -178,21 +178,39 @@ _Typically contains_: Verse paragraph
 
 #### Note
 
+An alert to the reader (for example, the note at the beginning of this page). Can be informational or cautionary.
+
+![A note wrapper containing a heading and text paragraph](https://s3.amazonaws.com/hederisapp-storage/assets-docs/note-wrapper.png)
+
+_Typically contains_: Generic subheading, Plain text paragraph
+
 #### Footnote
 
-_Typically contains_: Footnote paragraph
+A group of blocks or wrappers that make up a single footnote. For example, if your footnote contains multiple paragraphs, or a poem, or an extract, etc. you should wrap it in a Footnote wrapper.
+
+_Typically contains_: Footnote paragraph, Poetry wrapper, Verse paragraph, Extract wrapper, etc.
 
 #### Endnote
 
-_Typically contains_: Endnote paragraph
+A group of blocks or wrappers that make up a single endnote. For example, if your endnote contains multiple paragraphs, or a poem, or an extract, etc. you should wrap it in a Footnote wrapper.
+
+_Typically contains_: Endnote paragraph, Poetry wrapper, Verse paragraph, Extract wrapper, etc.
 
 #### Code Block
+
+A block of computer code.
 
 _Typically contains_: Code paragraph
 
 #### Example
 
+An instructional example, often used in nonfiction or education texts to illustrate how a certain exercise should look. Examples can contain a variety of content, like code samples, essays, legal briefs, etc.
+
+_Typically contains_: Generic subheading, Caption, Code paragraph, Plain text paragraph, most block types.
+
 #### Table
+
+Tables sometimes need to be grouped with a caption or other supplemental information. Like a figure wrapper, all of these pieces of information should be nested inside the table wrapper.
 
 _Typically contains_: Caption, table
 
