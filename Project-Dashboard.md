@@ -13,3 +13,5 @@ We're focusing our Alpha Testing phase around public domain documents from [Proj
 Currently, Hederis only supports manuscript uploads in Microsoft Word .docx format.
 
 To upload a new manuscript, first go to the [project dashboard](Project-Dashboard) for that project. Then, on the **Manuscript** tab, next to **Upload New Manuscript File**, click the **Choose File** button. A file picker window will open; use it to select the Microsoft Word document that you want to upload, then click **Open**. You'll see the file name next to the **Choose File** button on the Project Dashboard. Then click **Submit**.
+
+Wait a few moments and then refresh the page, and your imported file should appear in the list of documents on your Project Dashboard. If the file doesn't appear within 1-2 minutes, there may have been an error; email help@hederis.com and we'll sort it out for you.
