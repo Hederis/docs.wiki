@@ -12,6 +12,8 @@ To create a new project, click the **+New** button above the **My Projects** hea
 
 ![Create New Project button](img/home-page.png)
 
-This will open the *Create New Project* page. Enter the book's **Title**, **Author**, and **ISBN**\* in the fields, and select the **Group** from the dropdown menu. Click **Submit**, and you'll be taken to the [Project Dashboard](Project-Dashboard) for the project you just created.
+This will open the *Create New Project* page. Enter the book's **Title**, **Author**, and **ISBN**\* in the fields, and select the **Group**\*\* from the dropdown menu. Click **Submit**, and you'll be taken to the [Project Dashboard](Project-Dashboard) for the project you just created.
 
 \* If you're working with a sample file for the purpose of Alpha-testing, the value you use for the ISBN isn't important; add any number you like.
+
+\*\* During the alpha-testing stage, you _must_ select the "Alpha-testers" group.
