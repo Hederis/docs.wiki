@@ -160,6 +160,8 @@ _Typically contains_: Letter address, Letter salutation, Letter date, Letter sig
 
 Any nested section within a main book section. Nonfiction books are often divided into many levels sub-sections, and this wrapper can be used in that fashion. For example:
 
+![3 subsections, nested one within the other](assets-docs/nested-subsections.png)
+
 _Typically contains_: Any block type *EXCEPT* Chapter title
 
 #### Sidebar
