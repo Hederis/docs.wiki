@@ -280,21 +280,11 @@ A _block_ is a standalone chunk of text, like a paragraph. These are the main pi
 
 #### Attribution (cont'd)
 
-#### Letter address
+#### Letter heading, Letter address, Letter date, Letter salutation, Letter body, Letter closing, Letter signature, Letter postscript
 
-#### Letter salutation
+The parts of a letter should always appear inside of a Letter wrapper, like the following:
 
-#### Letter date
-
-#### Letter signature
-
-#### Letter heading
-
-#### Letter body
-
-#### Letter closing
-
-#### Letter postscript
+![A letter](https://s3.amazonaws.com/hederisapp-storage/assets-docs/letter.png)
 
 #### Generic subheading
 
@@ -312,4 +302,8 @@ If a definition consists of more than one paragraph, use this style for all para
 
 #### Box type
 
+It's common in nonfiction and reference texts to include a number of different, recurring types of sidebars. In addition to a title, these sidebars are often labeled with the type of sidebar that they are, and this style should be used for that purpose.
+
 #### Mark for Deletion
+
+A paragraph that should be deleted.
