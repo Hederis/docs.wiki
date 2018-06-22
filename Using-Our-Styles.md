@@ -110,6 +110,10 @@ Sometimes a group of paragraphs is meant to stand out from the main narrative te
 
 #### Extract
 
+An extract is a generic container for any content extracted from another source, either real or imaginary. For example, a passage from another (real) book, an article snippet from an imaginary newspaper, a selection of text messages between book characters, a selection from a play, etc. 
+
+_Typically contains_: Plain text paragraph, Verse paragraph, Quote paragraph, Dialogue paragraph, Speaker name, Generic subheading (e.g., for a newspaper headline)
+
 #### Figure
 
 Often images are accompanied by extra information that belongs with the image, like a caption or photo credit. These things should be grouped with the image inside a figure wrapper.
