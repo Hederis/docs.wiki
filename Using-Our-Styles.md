@@ -104,42 +104,125 @@ Notes meant to supplement the main narrative or add additional context, but that
  
 ## Wrappers
 
+Sometimes a group of paragraphs is meant to stand out from the main narrative text, for example as a note, sidebar, or a letter. These groups of paragraphs need to be inside of a _wrapper_, which conveys extra information about the type of information contained by this group of paragraphs, and denotes that these paragraphs belong together.
+
 ### Style guide: Wrappers
 
 #### Extract
 
 #### Figure
 
+Often images are accompanied by extra information that belongs with the image, like a caption or photo credit. These things should be grouped with the image inside a figure wrapper.
+
+_Typically contains_: Image holder, Caption, Attribution
+
 #### Bulleted List
+
+An unordered list of items (regardless of the marker type that you want to appear in the design).
+
+_Typically contains_: List item, List item (cont'd)
 
 #### Numbered List
 
+An ordered list of items (regardless of the numbering style that you want to appear in the design).
+
+_Typically contains_: List item, List item (cont'd)
+
 #### Simple List
+
+A short list of items similar to an unordered list, but usually represented in design without any marker at all.
+
+_Typically contains_: List item
 
 #### Definition List
 
+A list of key terms and their definitions.
+
+_Typically contains_: Definition term, Definition definition, Definition definition (cont'd)
+
 #### Epigraph
+
+_Typically contains_: Plain text paragraph, Verse paragraph
 
 #### Letter
 
+_Typically contains_: Letter address, Letter salutation, Letter date, Letter signature, Letter heading, Letter body, Letter closing, Letter postscript",
+
 #### Sub-section
+
+_Typically contains_: Any block type *EXCEPT* Chapter title
 
 #### Sidebar
 
 #### Poetry
 
+_Typically contains_: Verse paragraph
+
 #### Note
 
 #### Footnote
 
+_Typically contains_: Footnote paragraph
+
 #### Endnote
 
+_Typically contains_: Endnote paragraph
+
 #### Code Block
+
+_Typically contains_: Code paragraph
 
 #### Example
 
 #### Table
 
+_Typically contains_: Caption, table
+
 ## Blocks/paragraphs
 
 ### Style guide: Blocks/paragraphs
+
+Chapter title",
+    "hblktitle": "Section title",
+    "hblknumber": "Chapter/Section number",
+    "hblksubtitle": "Chaper/Section subtitle",
+    "hblkp": "Plain text paragraph",
+    "hblkp-cont": "Plain text paragraph (cont'd)",
+    "hblkv": "Verse paragraph",
+    "hblkau": "Author name",
+    "hblkdateline": "Dateline",
+    "hblksalutation": "Salutation",
+    "hblklocation": "Location",
+    "hblksig": "Signature",
+    "hblkcode": "Code paragraph",
+    "hblkendnote": "Endnote paragraph",
+    "hblkfootnote": "Footnote paragraph",
+    "hblkli": "List item",
+    "hblkli-cont": "List item (cont'd)",
+    "hblkimg": "Image holder",
+    "hblkcaption": "Caption",
+    "hblkdialogue": "Dialogue paragraph",
+    "hblkspeaker": "Speaker name",
+    "hblkquote": "Quote paragraph",
+    "hblkline-space": "Line space",
+    "hblkorn-space": "Ornamental space",
+    "hblktitlepage-contributor": "Titlepage contributor",
+    "hblktitlepage-imprint": "Titlepage imprint",
+    "hblktitlepage-publisher": "Titlepage publisher name",
+    "hblktitlepage-dateline": "Titlepage dateline",
+    "hblkattribution": "Attribution",
+    "hblkattribution-cont": "Attribution (cont'd)",
+    "hblkletter-address": "Letter address",
+    "hblkletter-salutation": "Letter salutation",
+    "hblkletter-date": "Letter date",
+    "hblkletter-signature": "Letter signature",
+    "hblkletter-heading": "Letter heading",
+    "hblkletter-body": "Letter body",
+    "hblkletter-closing": "Letter closing",
+    "hblkletter-postscript": "Letter postscript",
+    "hblksubhead": "Generic subheading",
+    "hblkdefterm": "Definition term",
+    "hblkdefinition": "Definition definition",
+    "hblkdefinition-cont": "Definition definition (cont'd)",
+    "hblktype": "Box type",
+    "hblkdelete": "Mark for Deletion",
