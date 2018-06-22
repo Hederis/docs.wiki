@@ -230,11 +230,11 @@ Occasionally, a paragraph is split by another block, like a figure, code block, 
 
 The main title of a book section (i.e., one of the sections listed in the Section breaks part of this documentation, above).
 
-#### Chapter/Section number
+#### Wrapper title
 
-#### Chapter/Section subtitle
+#### Chapter/Section/Wrapper number
 
-#### Sub-Section title
+#### Chapter/Section/Wrapper subtitle
 
 #### Verse paragraph
 
