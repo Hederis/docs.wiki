@@ -3,7 +3,7 @@
 # My Projects
 The home page of the Hederis app is the **My Projects** page. This is where you will be directed once you log into your account.
 
-A _project_ in Hederis is an individual manuscript. All of the projects that you have created will be listed here, on the My Projects page. Click on the name of a project to open its [Project Dashboard](Project-Dashboard).
+A _project_ in Hederis is an individual manuscript--typically a single book. All of the projects that you have created will be listed here, on the My Projects page. Click on the name of a project to open its [Project Dashboard](Project-Dashboard).
 
 You can return to this page at any time by clicking the **Home** button in the top left of your screen.
 
