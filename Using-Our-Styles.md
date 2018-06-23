@@ -2,32 +2,32 @@
 
 # About Styles
 
-There are three types of styles in our style set: section breaks, wrappers, and blocks.
+There are three types of styles in our style set: section breaks, wrappers, and blocks. A listing of the styles available in each group follows, as well as links to the style guide for more information about any individual style.
 
 ## Section breaks
 
-[Chapter](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#chapter)
-[Halftitle Page](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#halftitle-page)
-[Title Page](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#title-page)
-[Copyright Page](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#copyright-page)
-[Dedication](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#dedication)
-[Epigraph](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#epigraph)
-[Foreword](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#foreword)
-[Preface](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#preface)
-[TOC](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#toc)
-[Introduction](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#introduction)
-[Part](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#part)
-[Interlude](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#interlude)
-[Conclusion](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#conclusion)
-[Appendix](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#appendix)
-[Colophon](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#colophon)
-[Acknowledgments](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#acknowledgments)
-[Afterword](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#afterword)
-[Glossary](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#glossary)
-[Bibliography](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#bibliography)
-[About the Author](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#about-the-author)
-[Index](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#index)
-[Endnotes](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#endnotes)
+* [Chapter](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#chapter)
+* [Halftitle Page](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#halftitle-page)
+* [Title Page](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#title-page)
+* [Copyright Page](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#copyright-page)
+* [Dedication](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#dedication)
+* [Epigraph](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#epigraph)
+* [Foreword](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#foreword)
+* [Preface](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#preface)
+* [TOC](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#toc)
+* [Introduction](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#introduction)
+* [Part](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#part)
+* [Interlude](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#interlude)
+* [Conclusion](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#conclusion)
+* [Appendix](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#appendix)
+* [Colophon](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#colophon)
+* [Acknowledgments](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#acknowledgments)
+* [Afterword](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#afterword)
+* [Glossary](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#glossary)
+* [Bibliography](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#bibliography)
+* [About the Author](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#about-the-author)
+* [Index](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#index)
+* [Endnotes](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks#endnotes)
 
 ## Wrappers
 
