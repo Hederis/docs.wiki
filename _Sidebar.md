@@ -1,5 +1,5 @@
 1. [Using Our Styles](https://github.com/Hederis/docs/wiki/Using-Our-Styles)
     1. [About Styles](https://github.com/Hederis/docs/wiki/Using-Our-Styles#about-styles)
-    1. [Style Guide: Section Breaks](https://github.com/Hederis/docs/wiki/Using-Our-Styles#section-breaks)
-    1. [Style Guide: Wrappers](https://github.com/Hederis/docs/wiki/Using-Our-Styles#wrappers)
+    1. [Style Guide: Section Breaks](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks)
+    1. [Style Guide: Wrappers](https://github.com/Hederis/docs/wiki/Style-Guide:-Wrappers)
     1. [Style Guide: Blocks & Paragraphs](https://github.com/Hederis/docs/wiki/Style-Guide:-Blocks-&-paragraphs)
