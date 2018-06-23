@@ -2,4 +2,4 @@
     1. [About Styles](https://github.com/Hederis/docs/wiki/Using-Our-Styles#about-styles)
     1. [Style Guide: Section Breaks](https://github.com/Hederis/docs/wiki/Using-Our-Styles#section-breaks)
     1. [Style Guide: Wrappers](https://github.com/Hederis/docs/wiki/Using-Our-Styles#wrappers)
-    1. [Style Guide: Blocks & Paragraphs](https://github.com/Hederis/docs/wiki/Using-Our-Styles#blocksparagraphs)
+    1. [Style Guide: Blocks & Paragraphs](https://github.com/Hederis/docs/wiki/Style-Guide:-Blocks-&-paragraphs)
