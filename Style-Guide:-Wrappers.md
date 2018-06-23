@@ -82,7 +82,7 @@ _Typically contains_: Any block or wrapper type *EXCEPT* Chapter title. CAN NOT 
 
 Information that is supplemental to the topic being discussed, but not part of the main narrative.
 
-_Typically contains_: Generic subheading, Plain text paragraph, most block types
+_Typically contains_: Wrapper title, Plain text paragraph, most block types
 
 ***
 
@@ -132,7 +132,7 @@ _Typically contains_: Code paragraph
 
 An instructional example, often used in nonfiction or education texts to illustrate how a certain exercise should look. Examples can contain a variety of content, like code samples, essays, legal briefs, etc.
 
-_Typically contains_: Generic subheading, Caption, Code paragraph, Plain text paragraph, most block types.
+_Typically contains_: Wrapper title, Caption, Code paragraph, Plain text paragraph, most block types.
 
 ***
 
