@@ -2,8 +2,6 @@
 
 # About Styles
 
-# Types of Styles
-
 There are three types of styles in our style set: section breaks, wrappers, and blocks.
 
 ## Section breaks
