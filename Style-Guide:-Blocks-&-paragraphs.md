@@ -1,7 +1,5 @@
 A _block_ is a standalone chunk of text, like a paragraph. These are the main pieces of text in your book. Most novels don't contain much more than Chapter titles and Plain text paragraphs, but sometimes a book contains extra types of content, like poems, sub sections, letters, and so on, and those paragraphs should be tagged accordingly.
 
-## Style guide: Blocks & paragraphs
-
 ***
 
 ### Plain text paragraph
