@@ -10,6 +10,8 @@ When Hederis imports your manuscript, it'll attempt to identify and mark every [
 
 When you import a new Word .docx file, on your Project Dashboard you should see a list of the sections and chapters that were found in the file. To inspect each break, click the "Check Section Break" button below the section name. You will be presented with the following options:
 
+![The section break review dropdown](https://s3.amazonaws.com/hederisapp-storage/assets-docs/quick-check-section-break.png)
+
 ## Change type...
 
 There are a number of book section types that you can choose from (read about them here: [Style Guide: Section Breaks](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks)). To change the type of break used, simply click this button, and click on the name of the correct section type. You should see the section type (in parentheses) immediately change. Click Save to record your change.
