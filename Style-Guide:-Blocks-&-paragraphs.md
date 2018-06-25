@@ -42,7 +42,11 @@ If a section or wrapper has a subtitle, tag it with this style.
 
 ### Verse paragraph
 
-A single line of verse, often within a larger poem. Should always be nested inside of a Poetry wrapper (however a single Poetry wrapper can contain many Verse paragraphs).
+A single line of verse, often within a larger poem. Should always be nested inside of a Poetry wrapper (however a single Poetry wrapper can contain many Verse paragraphs). E.g.:
+
+![An epigraph with an attribution](https://s3.amazonaws.com/hederisapp-storage/assets-docs/attribution.png)
+
+_Required wrapper_: Poetry
 
 ***
 
@@ -67,6 +71,10 @@ Occasionally a section will include a salutation, for example, "Dear Reader", wh
 ### Location
 
 A location. For example, if the beginning of a chapter is marked by a date and location, e.g.:
+
+![A location line at the start of a chapter](https://s3.amazonaws.com/hederisapp-storage/assets-docs/location-line.png)
+
+This style might also be used on a titlepage, to tag the location of the publisher.
 
 ***
 
@@ -148,9 +156,15 @@ _Required wrapper_: Extract or Epigraph, depending on the context
 
 ### Attribution
 
+The source (speaker, book title, etc.) of a quote or extract. For example:
+
+![An epigraph with an attribution](https://s3.amazonaws.com/hederisapp-storage/assets-docs/attribution.png)
+
 ***
 
 ### Attribution (cont'd)
+
+If an attribution requires multiple lines, use this style for all lines after the first. See immediately above for an example.
 
 ***
 
@@ -201,6 +215,10 @@ _Required wrapper_: Letter
 ***
 
 ### Generic subheading
+
+Occasionally, a section or wrapper might require a heading interspersed within the text, without requiring the text to be split into [sub-sections](https://github.com/Hederis/docs/wiki/Style-Guide:-Wrappers#sub-section). In those rare cases, this style should be used for the subheading. A common use of this would be within a sidebar that uses subheadings, e.g.:
+
+![A sidebar with a generic subheading a few paragraphs in](https://s3.amazonaws.com/hederisapp-storage/assets-docs/generic-subheading.png)
 
 ***
 
