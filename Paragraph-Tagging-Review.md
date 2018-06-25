@@ -6,6 +6,26 @@
 
 When Hederis imports your manuscript, it'll attempt to identify and mark every [section break](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks) in your file.\* You can quickly review and make basic changes to these section breaks right from your Project Dashboard.
 
-\* NOTE: During the alpha-testing phase, the AI that locates section breaks has not been turned on. The Hederis import transformations will automatically mark the beginning of every file as a new chapter, but it is up to each user to change those default breaks to the correct break type, and to add additional section breaks as needed.
+\* NOTE: During the alpha-testing phase, the AI that locates section breaks has not been turned on. The Hederis import transformations will automatically mark the beginning of every file as a new chapter, but it is up to each user to change those default breaks to the correct break type, and to add additional section breaks as needed via the Advanced Review Pane (see next section).
+
+When you import a new Word .docx file, on your Project Dashboard you should see a list of the sections and chapters that were found in the file. To inspect each break, click the "Check Section Break" button below the section name. You will be presented with the following options:
+
+## Change type...
+
+There are a number of book section types that you can choose from (read about them here: [Style Guide: Section Breaks](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks)). To change the type of break used, simply click this button, and click on the name of the correct section type. You should see the section type (in parentheses) immediately change. Click Save to record your change.
+
+## Move up, Move down
+
+Each section break is surrounded by a few lines of text that occur both before and after the break. If the break has been inserted at a slightly wrong location, you can move it up or down within the limits of these provided paragraphs. If the break has been inserted at a drastically wrong location (i.e., if you need to move it more than a few paragraphs up or down), then you should use the Advanced Review Pane (see below).
+
+Note that all text paragraphs **must** occur inside a section break. This means that the first thing in your manuscript will always be a section break, however you may use any break type that you choose here.
+
+## Save
+
+Saves your changes. 
+
+## Open advanced review pane...
+
+If you need to do more than the simple options provided on the Project Dashboard, you can click through to an advanced style editor, as described next.
 
 # The Advanced Review Pane
