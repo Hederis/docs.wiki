@@ -1,3 +1,6 @@
+1. [Paragraph Tagging Review](https://github.com/Hederis/docs/wiki/Paragraph-Tagging-Review)
+    1. [Check Section Breaks (Dashboard)](https://github.com/Hederis/docs/wiki/Paragraph-Tagging-Review#check-section-breaks-dashboard)
+    1. [The Advanced Review Pane](https://github.com/Hederis/docs/wiki/Paragraph-Tagging-Review#the-advanced-review-pane)
 1. [Using Our Styles](https://github.com/Hederis/docs/wiki/Using-Our-Styles)
     1. [About Styles](https://github.com/Hederis/docs/wiki/Using-Our-Styles#about-styles)
     1. [Style Guide: Section Breaks](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks)
