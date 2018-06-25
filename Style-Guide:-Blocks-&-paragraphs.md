@@ -1,8 +1,12 @@
 A _block_ is a standalone chunk of text, like a paragraph. These are the main pieces of text in your book. Most novels don't contain much more than Chapter titles and Plain text paragraphs, but sometimes a book contains extra types of content, like poems, sub sections, letters, and so on, and those paragraphs should be tagged accordingly.
 
+When it comes to your book design, blocks can be designed differently depending both on the name of the block **and** the wrapper or section it appears within. For example, you can use the "Plain text paragraph" style both as your main chapter text _and_ within your extract wrappers, and apply different designs to each based purely on the container it appears within. This means that you do not need special styles for every type of text paragraph--you can rely on this type of positional design, and use a simpler set of style names.
+
 ***
 
 ### Plain text paragraph
+
+A simple paragraph of text. This can appear in many locations (for example, as the main text within a chapter, as well as inside an extract wrapper).
 
 ***
 
@@ -61,6 +65,8 @@ Occasionally a section will include a salutation, for example, "Dear Reader", wh
 ***
 
 ### Location
+
+A location. For example, if the beginning of a chapter is marked by a date and location, e.g.:
 
 ***
 
