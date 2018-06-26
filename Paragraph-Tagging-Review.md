@@ -32,7 +32,11 @@ If you need to do more than the simple options provided on the Project Dashboard
 
 # The Advanced Review Pane
 
+![What you see upon first landing on the advanced review pane](https://s3.amazonaws.com/hederisapp-storage/assets-docs/arp-home.png)
+
 ## View Word Formatting
+
+![With the View Word Formatting button activated you can see the initial Word formatting](https://s3.amazonaws.com/hederisapp-storage/assets-docs/arp-view-word-format.png)
 
 ## Save
 
@@ -42,7 +46,11 @@ If you need to do more than the simple options provided on the Project Dashboard
 
 ## Find more like this
 
+![Clicking through to see a list of similar paragraphs](https://s3.amazonaws.com/hederisapp-storage/assets-docs/arp-find-more.png)
+
 ## Sections
+
+![Options available when working with section breaks](https://s3.amazonaws.com/hederisapp-storage/assets-docs/arp-section.png)
 
 ### Change break type
 
@@ -52,6 +60,8 @@ If you need to do more than the simple options provided on the Project Dashboard
 
 ## Wrappers
 
+![Options available when working with wrappers](https://s3.amazonaws.com/hederisapp-storage/assets-docs/arp-wrapper.png)
+
 ### Change wrapper type
 
 ### Move up, Move down
@@ -59,6 +69,8 @@ If you need to do more than the simple options provided on the Project Dashboard
 ### Delete
 
 ## Blocks
+
+![Options available when working with paragraphs](https://s3.amazonaws.com/hederisapp-storage/assets-docs/arp-block.png)
 
 ### Insert new section break
 
