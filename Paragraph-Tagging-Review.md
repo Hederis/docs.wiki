@@ -31,3 +31,41 @@ Saves your changes.
 If you need to do more than the simple options provided on the Project Dashboard, you can click through to an advanced style editor, as described next.
 
 # The Advanced Review Pane
+
+## View Word Formatting
+
+## Save
+
+## Undo
+
+## Click a style to make changes
+
+## Find more like this
+
+## Sections
+
+### Change break type
+
+### Move up, Move down
+
+### Delete
+
+## Wrappers
+
+### Change wrapper type
+
+### Move up, Move down
+
+### Delete
+
+## Blocks
+
+### Insert new section break
+
+### Insert new wrapper
+
+### Change paragraph type
+
+### Move up, Move down
+
+### Delete
