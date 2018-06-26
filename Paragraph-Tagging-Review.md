@@ -40,9 +40,15 @@ If you need to do more than the simple options provided on the Project Dashboard
 
 ## Save
 
+Save your work! Currently, Hederis **does not** auto-save, so be sure to click the Save button at regular intervals.
+
 ## Undo
 
+If you make a change you don't like, you can Undo it by clicking this button. Keep clicking the Undo button to sequentially undo all the changes you've made, one by one.
+
 ## Click a style to make changes
+
+To start updating the styles and sections in your file, click on the style name of the paragraph you want to edit. If you want to add a new section break, click on the style name of the paragraph that marks the start of the new section (i.e., the first paragraph within your new section). If you want to add a new wrapper, click on the style name of the first paragraph that should appear within the wrapper, and then use the "Move up" and "Move down" buttons to either move paragraphs inside the wrapper, or move the Wrapper start and end tags so that they surround your desired paragraphs. See the sections below for more details on working with paragraphs, section breaks, and wrappers.
 
 ## Find more like this
 
