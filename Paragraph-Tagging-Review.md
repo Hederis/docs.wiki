@@ -46,7 +46,13 @@ If you need to do more than the simple options provided on the Project Dashboard
 
 ## Find more like this
 
+Once you've selected a paragraph, click this button to open a panel with a list of any other paragraphs in your file that have similar formatting to your selection. This can help with quickly pinpointing all the the chapter titles in your file, for example.
+
 ![Clicking through to see a list of similar paragraphs](https://s3.amazonaws.com/hederisapp-storage/assets-docs/arp-find-more.png)
+
+The paragraphs are matched based on their formatting in the Word file--for example, if they had the same font size, text alignment, and even used the same Word style name. Note that the paragraphs must be an exact match to the Word formatting of your selected paragraph, so be very careful that you haven't missed any paragraphs that might have had slight styling differences in your Word file.
+
+Navigate through the list of matches using the "Previous" and "Next" buttons, or by clicking on the paragraph text in your list of matches. When you navigate to one of the matches, that paragraph will become the active selection, and any changes you make from the options in the far left sidebar will be applied to that selection.
 
 ## Sections
 
