@@ -36,7 +36,13 @@ If you need to do more than the simple options provided on the Project Dashboard
 
 ## View Word Formatting
 
+Hederis preserves a selection of the Word .docx formatting from your uploaded file, and you can choose to display that formatting, to help you more easily navigate your file.
+
+Note that none of this formatting will be applied to the final, designed book in Hederis. The formatting is only preserved here in the Advanced Review Pane, to help you identify paragraphs that may have been styled differently in your source Word file.
+
 ![With the View Word Formatting button activated you can see the initial Word formatting](https://s3.amazonaws.com/hederisapp-storage/assets-docs/arp-view-word-format.png)
+
+You can also use the "Find more like this" option to get a list of paragraphs that used similar formatting (or even used the same style name in Word)--see below.
 
 ## Save
 
