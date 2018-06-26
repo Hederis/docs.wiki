@@ -32,7 +32,11 @@ If you need to do more than the simple options provided on the Project Dashboard
 
 # The Advanced Review Pane
 
+The Advanced Review Pane is your one-stop shop for editing your document styles and section breaks. You can insert new section breaks, wrap paragraphs in wrappers (for example, to create an extract block, or a sidebar), and change the tags used for individual paragraphs so that your file is both semantically correct and ready to be designed (see the Introduction above for more on the importance of semantic tagging).
+
 ![What you see upon first landing on the advanced review pane](https://s3.amazonaws.com/hederisapp-storage/assets-docs/arp-home.png)
+
+When you open the Advanced Review Pane, you have a limited menu that will expand once you select a paragraph from your file (see the "Click a style to make changes" documentation below).
 
 ## View Word Formatting
 
@@ -73,6 +77,8 @@ When working with section breaks, you have a few options. If you want to insert 
 ![Options available when working with section breaks](https://s3.amazonaws.com/hederisapp-storage/assets-docs/arp-section.png)
 
 ### Change break type
+
+Change the type of section to one of the provided section options. These options correspond to standard book components, and you can read more about each type of section and how to use them here: [Style Guide: Section Breaks](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks).
 
 ### Move up, Move down
 
