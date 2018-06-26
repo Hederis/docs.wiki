@@ -66,7 +66,9 @@ The paragraphs are matched based on their formatting in the Word file--for examp
 
 Navigate through the list of matches using the "Previous" and "Next" buttons, or by clicking on the paragraph text in your list of matches. When you navigate to one of the matches, that paragraph will become the active selection, and any changes you make from the options in the far left sidebar will be applied to that selection.
 
-## Sections
+## Working with Sections
+
+When working with section breaks, you have a few options. If you want to insert a new section break, see the "Working with Paragraphs" documentation below.
 
 ![Options available when working with section breaks](https://s3.amazonaws.com/hederisapp-storage/assets-docs/arp-section.png)
 
@@ -76,7 +78,9 @@ Navigate through the list of matches using the "Previous" and "Next" buttons, or
 
 ### Delete
 
-## Wrappers
+## Working with Wrappers
+
+Your options for working with wrappers are similar to your section break options. If you want to insert a new wrapper, see the "Working with Paragraphs" documentation below.
 
 ![Options available when working with wrappers](https://s3.amazonaws.com/hederisapp-storage/assets-docs/arp-wrapper.png)
 
@@ -86,7 +90,7 @@ Navigate through the list of matches using the "Previous" and "Next" buttons, or
 
 ### Delete
 
-## Blocks
+## Working with Paragraphs
 
 ![Options available when working with paragraphs](https://s3.amazonaws.com/hederisapp-storage/assets-docs/arp-block.png)
 
