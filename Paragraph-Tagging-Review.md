@@ -82,7 +82,11 @@ Change the type of section to one of the provided section options. These options
 
 ### Move up, Move down
 
+If your section break is in the wrong location, use these buttons to move the break up or down, one paragraph at a time.
+
 ### Delete
+
+Deletes the section break entirely. The section contents will be merged with the previous section in your book.
 
 ## Working with Wrappers
 
@@ -92,9 +96,17 @@ Your options for working with wrappers are similar to your section break options
 
 ### Change wrapper type
 
+Change the type of wrapper to one of the provided wrapper options. These options correspond to standard book components, and you can read more about each type of wrapper and how to use them here: [Style Guide: Wrappers](https://github.com/Hederis/docs/wiki/Style-Guide:-Wrappers).
+
 ### Move up, Move down
 
+If the start or end of your wrapper block is in the wrong location, use these buttons to move the start or end delimeter up or down, one paragraph at a time. 
+
+_Helpful tip:_ If you have multiple paragraphs that need to be moved inside of a wrapper, instead of moving each paragraph up or down one by one so that it is inside the wrapper, select one of the wrapper delimeters and move it up or down to enclose your paragraphs.
+
 ### Delete
+
+Deletes the wrapper entirely. Any paragraphs inside the wrapper will moved into the main section flow and will not be deleted.
 
 ## Working with Paragraphs
 
@@ -102,7 +114,11 @@ Your options for working with wrappers are similar to your section break options
 
 ### Insert new section break
 
+Use this to add a new section break above the selected paragraph. Choose from one of the provided section options, all of which correspond to standard book components; you can read more about each type of section and how to use them here: [Style Guide: Section Breaks](https://github.com/Hederis/docs/wiki/Style-Guide:-Section-breaks).
+
 ### Insert new wrapper
+
+Use this to add a new wrapper container above the selected paragraph. Choose from one of the provided wrapper options, all of which correspond to standard book components; you can read more about each type of wrapper and how to use them here: [Style Guide: Wrappers](https://github.com/Hederis/docs/wiki/Style-Guide:-Wrappers).
 
 ### Change paragraph type
 
