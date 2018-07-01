@@ -110,7 +110,7 @@ Deletes the wrapper entirely. Any paragraphs inside the wrapper will moved into 
 
 ## Working with Paragraphs
 
-![Options available when working with paragraphs](https://s3.amazonaws.com/hederisapp-storage/assets-docs/arp-block.png)
+![Options available when working with paragraphs](https://s3.amazonaws.com/hederisapp-storage/assets-docs/quick-apply.png)
 
 ### Insert new section break
 
@@ -122,6 +122,14 @@ Use this to add a new wrapper container above the selected paragraph. Choose fro
 
 ### Change paragraph type
 
+### Quick Apply...
+
+This handy button lets you apply the last paragraph style you chose to any new selection. It's a handy tool for applying the same paragraph style to a multiple paragraphs in a row. To use it, select a paragraph and then apply your chosen style. You'll see the "Quick Apply" button update to show that style name. Then, click the button to turn on "Quick Apply" mode. Now all you need to do is select another paragraph, and that style will automatically be applied to your selection without any further action required from you. To turn off "Quick Apply" mode, simply click the "Quick Apply" button again.
+
 ### Move up, Move down
 
+Move the selected paragraph up or down, one paragraph at a time.
+
 ### Delete
+
+Delete the selected paragraph.
