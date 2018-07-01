@@ -54,7 +54,7 @@ Save your work! Currently, Hederis **does not** auto-save, so be sure to click t
 
 ## Undo
 
-If you make a change you don't like, you can Undo it by clicking this button. Keep clicking the Undo button to sequentially undo all the changes you've made, one by one.
+If you make a change you don't like, you can Undo it by clicking this button. Keep clicking the Undo button to sequentially undo all the changes you've made, one by one, through your last 20 changes.
 
 ## Click a style to make changes
 
