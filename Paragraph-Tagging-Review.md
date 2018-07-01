@@ -122,6 +122,8 @@ Use this to add a new wrapper container above the selected paragraph. Choose fro
 
 ### Change paragraph type
 
+Each paragraph should be tagged with a style category that reflects the type of content within the paragraph. Most novels don't contain much more than Chapter titles and Plain text paragraphs, but sometimes a book contains extra types of content, like poems, sub sections, letters, and so on, and those paragraphs should be tagged accordingly. To change the style used for a paragraph, select the paragraph by clicking its style name, and then choose the correct style name from this dropdown. You can read more about paragraph style options here: [Style Guide: Paragraphs & Blocks](https://github.com/Hederis/docs/wiki/Style-Guide:-Blocks-&-paragraphs).
+
 ### Quick Apply...
 
 This handy button lets you apply the last paragraph style you chose to any new selection. It's a handy tool for applying the same paragraph style to a multiple paragraphs in a row. To use it, select a paragraph and then apply your chosen style. You'll see the "Quick Apply" button update to show that style name. Then, click the button to turn on "Quick Apply" mode. Now all you need to do is select another paragraph, and that style will automatically be applied to your selection without any further action required from you. To turn off "Quick Apply" mode, simply click the "Quick Apply" button again.
