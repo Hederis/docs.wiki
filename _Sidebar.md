@@ -1,3 +1,4 @@
+1.[Create an Account](https://github.com/Hederis/docs/wiki/Account-Setup)
 1. [Paragraph Tagging Review](https://github.com/Hederis/docs/wiki/Paragraph-Tagging-Review)
     1. [Check Section Breaks (Dashboard)](https://github.com/Hederis/docs/wiki/Paragraph-Tagging-Review#check-section-breaks-dashboard)
     1. [The Advanced Review Pane](https://github.com/Hederis/docs/wiki/Paragraph-Tagging-Review#the-advanced-review-pane)
