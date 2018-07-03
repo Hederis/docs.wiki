@@ -1,5 +1,6 @@
 1. [Create an Account](https://github.com/Hederis/docs/wiki/Account-Setup)
 1. [Create a Project](https://github.com/Hederis/docs/wiki/My-Projects-Home)
+1. [Navigating the Project Dashboard](https://github.com/Hederis/docs/wiki/Project-Dashboard)
 1. [Paragraph Tagging Review](https://github.com/Hederis/docs/wiki/Paragraph-Tagging-Review)
     1. [Check Section Breaks (Dashboard)](https://github.com/Hederis/docs/wiki/Paragraph-Tagging-Review#check-section-breaks-dashboard)
     1. [The Advanced Review Pane](https://github.com/Hederis/docs/wiki/Paragraph-Tagging-Review#the-advanced-review-pane)
